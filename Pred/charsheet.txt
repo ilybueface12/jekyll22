@@ -1,0 +1,9 @@
+ФИО: {{full_name}}
+Профессия: {{job}}
+АДРЕС: {{address}}
+Сила: {{strengh}}
+Ловкость: {{speed}}
+Выносливость: {{stamina}}
+Интеллект: {{education}}
+Удача: {{lucky}}
+Способность: {{abilities_result}}
